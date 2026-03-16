@@ -1,0 +1,10 @@
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\bin\Debug\antoanvabaomathttt.exe.config
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\bin\Debug\antoanvabaomathttt.exe
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\bin\Debug\antoanvabaomathttt.pdb
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.csproj.AssemblyReference.cache
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.Form1.resources
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.Properties.Resources.resources
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.csproj.GenerateResource.cache
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.exe
+C:\Users\ADMIN\Desktop\antoanvabaomathttt\obj\Debug\antoanvabaomathttt.pdb
